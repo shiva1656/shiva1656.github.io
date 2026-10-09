@@ -1,10 +1,91 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <title>SnapTimer</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screenshot Organizer SnapTimer</title>
+<meta name="description" content="Screenshot Organizer SnapTimer for Android: sort new screenshots into folders with a timer, search screenshots by the text inside them offline, and clean up duplicate gallery copies.">
+<style>
+  :root { --text:#1f2933; --muted:#52606d; --bg:#ffffff; --card:#f4f7fb; --accent:#0d47a1; --accent-2:#1565c0; --line:#e4e7eb; --on-accent:#ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text:#e4e7eb; --muted:#9aa5b1; --bg:#12161c; --card:#1b222b; --accent:#7cb3ff; --accent-2:#5c9cf0; --line:#2a313a; --on-accent:#0b1a33; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 16px; }
+  header { padding:48px 0 32px; border-bottom:1px solid var(--line); }
+  .badge { display:inline-block; width:56px; height:56px; border-radius:14px; background:var(--accent);
+           color:var(--on-accent); font-weight:700; font-size:24px; line-height:56px; text-align:center; }
+  h1 { font-size:2rem; line-height:1.2; margin:16px 0 8px; }
+  .lead { color:var(--muted); font-size:1.1rem; margin:0 0 24px; max-width:640px; }
+  .btn { display:inline-block; padding:12px 20px; border-radius:10px; background:var(--accent);
+         color:var(--on-accent); text-decoration:none; font-weight:600; margin:0 8px 8px 0; }
+  .btn.secondary { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  h2 { font-size:1.35rem; margin:40px 0 12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+  .card { background:var(--card); border-radius:12px; padding:16px; }
+  .card h3 { margin:0 0 6px; font-size:1.05rem; color:var(--accent); }
+  .card p { margin:0; color:var(--text); }
+  ul { padding-left:20px; }
+  footer { margin:48px 0 0; padding:24px 0 40px; border-top:1px solid var(--line); color:var(--muted); font-size:.95rem; }
+  a { color:var(--accent); }
+</style>
 </head>
 <body>
-  <h1>SnapTimer</h1>
-  <p>App is live.</p>
+<header>
+  <div class="wrap">
+    <span class="badge" aria-hidden="true">S</span>
+    <h1>Screenshot Organizer SnapTimer</h1>
+    <p class="lead">An Android app that puts your screenshots where you want them.
+    Pick a folder, start the screenshot timer, and every screenshot you take is
+    saved into that folder. Find any screenshot later by the text inside it.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.snaptimer.screenshotorganizer">Get it on Google Play</a>
+    <a class="btn secondary" href="privacy-policy.html">Privacy policy</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><h3>Screenshot timer</h3>
+      <p>Choose a folder and start the timer. New screenshots are saved into that folder while you use any other app.</p></div>
+    <div class="card"><h3>Folders</h3>
+      <p>Organize screenshots by topic. The free version includes 3 folders; Premium unlocks unlimited folders.</p></div>
+    <div class="card"><h3>Search by text (offline)</h3>
+      <p>Text recognition runs on your phone, so you can search your screenshots by the words inside them without uploading anything.</p></div>
+    <div class="card"><h3>Import and edit</h3>
+      <p>Import existing screenshots into folders, then crop, rotate, flip or draw on them.</p></div>
+    <div class="card"><h3>Floating screenshot button</h3>
+      <p>An optional floating button takes a screenshot from any app with one tap, after you allow screen capture.</p></div>
+    <div class="card"><h3>Duplicate cleanup</h3>
+      <p>Removes the gallery copies of screenshots you have already saved in your folders. Android asks you to confirm before anything is deleted.</p></div>
+  </div>
+
+  <h2>Free and Premium</h2>
+  <p>The app is free to download. The free version shows ads and includes 3
+  folders. Premium (monthly, yearly or one-time lifetime purchase through Google
+  Play) removes ads and unlocks unlimited folders.</p>
+
+  <h2>Your privacy</h2>
+  <ul>
+    <li>Your screenshots, the text found in them and your folders stay on your phone. We have no servers and never upload them.</li>
+    <li>The free version shows ads from Google AdMob, which collects some device data (such as the advertising ID and approximate location) for advertising, analytics and fraud prevention.</li>
+    <li>Purchases are handled by Google Play; we never see your payment details.</li>
+  </ul>
+  <p>Full details: <a href="privacy-policy.html">Privacy policy</a>.</p>
+
+  <h2>Support</h2>
+  <p>Questions or problems? Email
+  <a href="mailto:snaptimersupport@gmail.com">snaptimersupport@gmail.com</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    Screenshot Organizer SnapTimer · Developer: R1 Labs (Macharla Shiva Kumar) ·
+    <a href="privacy-policy.html">Privacy policy</a> ·
+    <a href="https://play.google.com/store/apps/details?id=com.snaptimer.screenshotorganizer">Google Play</a>
+  </div>
+</footer>
 </body>
 </html>
