@@ -25,7 +25,7 @@
 <main>
 <h1>Privacy Policy</h1>
 <p class="meta">Screenshot Organizer SnapTimer (Android, package <code>com.snaptimer.screenshotorganizer</code>)<br>
-Developer: R1 Labs (Macharla Shiva Kumar) · Effective date: October 10, 2026</p>
+Developer: R1 Labs (Macharla Shiva Kumar) · Effective date: December 6, 2026</p>
 
 <p>This policy explains what information the Screenshot Organizer SnapTimer app
 ("the app", "we") handles, what stays on your phone, and what is sent to
@@ -38,8 +38,8 @@ screenshots and, while the screenshot timer is running, saves each new one into
 the folder you picked. You can also import existing screenshots into folders,
 search them by the text they contain, edit them (crop, rotate, draw), share
 them, remove duplicate gallery copies, and optionally take screenshots with a
-floating button. Premium features are available through
-Google Play subscriptions or a one-time purchase.</p>
+floating button. The app is completely free: it has no ads, no subscriptions
+and no in-app purchases.</p>
 
 <h2>2. Data that stays on your device</h2>
 <p>The following is processed and stored <strong>only on your device</strong>.
@@ -70,35 +70,25 @@ by the app:</p>
 <p>The app is excluded from Android cloud backup, so this local data is removed
 when you uninstall the app or clear its data.</p>
 
-<h2>3. Data collected and shared by third-party services</h2>
-<p>The app includes software development kits (SDKs) from Google. These SDKs
-automatically collect some data from your device and send it to Google over an
-encrypted connection. We do not receive this data ourselves.</p>
+<h2>3. Data collected by a third-party service (Google ML Kit)</h2>
+<p>The app includes one software development kit (SDK) from Google: ML Kit text
+recognition. ML Kit runs on your device; your screenshots and their text are
+not sent to Google. It automatically collects some technical data from your
+device and sends it to Google over an encrypted connection. We do not receive
+this data ourselves, and it is not shared with other companies.</p>
 <table>
   <tr><th>Data</th><th>Collected by</th><th>Why</th></tr>
-  <tr><td>Approximate location (estimated from your IP address)</td>
-      <td>Google AdMob</td><td>Advertising, analytics, fraud prevention</td></tr>
-  <tr><td>App interactions (for example app launches, taps, ad views)</td>
-      <td>Google AdMob</td><td>Advertising, analytics, fraud prevention</td></tr>
-  <tr><td>Diagnostics (app and SDK performance information)</td>
-      <td>Google AdMob, Google ML Kit</td><td>Analytics, fraud prevention, improving the SDK</td></tr>
-  <tr><td>Device identifiers (Android advertising ID, app set ID, per-installation IDs)</td>
-      <td>Google AdMob, Google ML Kit</td><td>Advertising, analytics, fraud prevention</td></tr>
+  <tr><td>Diagnostics (app and SDK performance information, error codes)</td>
+      <td>Google ML Kit</td><td>Analytics (keeping text recognition working and improving it)</td></tr>
+  <tr><td>Device and app information (device model, Android version, app name and version)</td>
+      <td>Google ML Kit</td><td>Analytics</td></tr>
+  <tr><td>Device identifiers (per-installation IDs)</td>
+      <td>Google ML Kit</td><td>Analytics</td></tr>
 </table>
-<p><strong>Advertising (Google AdMob).</strong> The free version of the app may
-show ads served by Google AdMob, which collects and shares the data above with
-Google to show ads, measure them and prevent fraud. Ads may be personalized
-unless you limit this. Users in the European Economic Area, the United Kingdom
-and Switzerland are asked for consent through Google's consent form before
-personalized ads are shown. Learn more:
-<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
-<p><strong>Text recognition (Google ML Kit).</strong> ML Kit runs on your device;
-your screenshots and their text are not sent to Google. ML Kit may send
-diagnostic and usage information (device and app details, performance metrics,
-identifiers) to Google; it does not share this with third parties.</p>
-<p><strong>Purchases (Google Play Billing).</strong> Subscriptions and purchases
-are processed by Google Play. We do not receive or store your payment details.
-The app checks with Google Play whether you have an active purchase.</p>
+<p><strong>No ads, no purchases.</strong> From version 2.7.0 the app does not
+show ads, does not use the Android advertising ID, and does not sell anything.
+Older versions (2.6.2 and earlier) also included the Google AdMob SDK and
+Google Play Billing; if you still use an older version, please update the app.</p>
 
 <h2>4. Permissions the app asks for</h2>
 <ul>
@@ -109,29 +99,25 @@ The app checks with Google Play whether you have an active purchase.</p>
   <li><strong>Display over other apps</strong> – only if you enable the floating screenshot button.</li>
   <li><strong>Screen capture</strong> (asked by Android each time it is needed) – only when you use the floating button.</li>
   <li><strong>Ignore battery optimizations</strong> (optional) – so screenshot detection keeps working in the background.</li>
-  <li><strong>Internet</strong> – used only by the Google services described in section 3.</li>
+  <li><strong>Internet</strong> – used only by Google ML Kit as described in section 3.</li>
 </ul>
 
 <h2>5. Your choices</h2>
 <ul>
-  <li>You can reset or delete your advertising ID, or opt out of ad
-  personalization, in your phone's <em>Settings → Google → Ads</em> (or
-  <em>Settings → Privacy → Ads</em>, depending on the device).</li>
   <li>You can revoke any permission at any time in Android settings.</li>
   <li>You can delete all data stored by the app by clearing the app's storage or
   uninstalling it.</li>
-  <li>A premium purchase removes ads.</li>
 </ul>
 
 <h2>6. Data retention and deletion</h2>
 <p>Data stored on your device stays there until you delete it, clear the app's
 data, or uninstall the app. We do not keep copies on any server, so there is no
-account or server data for us to delete. Data collected by Google through the
-SDKs is handled under
+account or server data for us to delete. Data collected by Google through ML Kit
+is handled under
 <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 
 <h2>7. Security</h2>
-<p>Data sent by the Google SDKs is encrypted in transit. Data stored by the app
+<p>Data sent by Google ML Kit is encrypted in transit. Data stored by the app
 is kept in its private storage area, which other apps cannot access.</p>
 
 <h2>8. Children</h2>
